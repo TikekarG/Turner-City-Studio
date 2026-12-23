@@ -1,4 +1,4 @@
-TURNER CITY STUDIO V0.6
+TURNER CITY STUDIO V0.8
 =======================
 Extract the entire ZIP. Open Turner City Studio.html in current Chrome or Edge.
 Keep the models folder beside the HTML. No hosting or SketchUp is needed for planning.
@@ -8,16 +8,19 @@ On launch choose Create new project or Open JSON project. Older .city files are 
 Save project (Ctrl+S) downloads a named .json containing placed objects, transforms,
 roads, shapes, named nested groups, group visibility, scene views, current camera,
 layers, grid/snap, site and imported additions.
-The 70 bundled models are referenced by project ID, not embedded in each JSON.
+The 81 bundled models are referenced by project ID, not embedded in each JSON.
 Share the JSON with teammates who have this same application package.
 New project keeps the currently loaded library additions but clears the layout, groups and scenes.
-Save library separately if you want to reuse additions in other sessions.
+Library additions are embedded in the saved project JSON. General library management has been removed.
 
 ROADS
 Select Road, choose type and width, then click control points.
 Spline roads finish with Enter or Finish spline. To edit a road already placed,
 choose Select / move and select the road (or select it in Scene objects).
 Change Road width (m) or Width preset in Properties. The centreline stays fixed.
+Road endpoints appear when selected. Drag an endpoint directly or use Move vertex.
+Add vertex inserts a point near the centreline; Remove vertex deletes a control point.
+At least two vertices (three for closed roads) remain. Curve/arc topology edits convert to spline; circular edits use a closed spline. Older roads retain their sampled path until edited.
 
 SHAPES
 Choose Shapes in the toolbar, then type and colour in the right panel.
@@ -35,9 +38,11 @@ GIZMO
 Select a building, road, plot, park or shape.
 Drag red X or green Y arrows to move along world axes; drag the centre square
 to move freely in the site plane. Drag the amber ring to rotate about vertical Z.
-Elevation remains editable in building Properties. Top view is useful for precision.
+Building width, depth and height are read-only; elevation is not an editable field. Existing saved dimensions/elevations are retained when opening older projects, except 26, 59 and 69 which adopt their replacement model dimensions. All translations are horizontal XY; top view is useful for precision.
 
 GROUPS AND SCENE OBJECTS
+Groups and Scene objects are separate panels below Layers; grouped members are in Groups, ungrouped objects in Scene objects.
+Drag select: choose the toolbar tool and drag left-to-right to enclose, or right-to-left to cross. Shift/Ctrl toggles hits in the existing selection. Building selection uses projected bounding envelopes; roads and shapes use sampled outlines. Visible groups are selected as units. Return to Select / move to transform.
 Shift+click or Ctrl+click objects in the viewport or the scene tree to toggle multiple selections.
 Plain click replaces the selection; modifier-click on an empty area keeps it.
 Middle-button drag or the Pan tool pans the workspace; Shift is no longer a pan shortcut.
@@ -53,7 +58,7 @@ Hover over controls for contextual tooltips. Group transforms are stored as
 individual world-space object transforms, so ungrouping does not move objects.
 
 SAVED VIEWS
-Enter a scene name and click + New view. Click a scene row to recall it.
+Saved views are above Properties. Enter a scene name and click New view. Click a scene row to recall it.
 Change camera/layers/grid, then click Update selected (or Alt+U) to overwrite
 that scene. To rename, select scene, edit name and click Rename on its row.
 Save project to persist scenes to disk; opening the JSON restores them.
@@ -61,7 +66,7 @@ Save project to persist scenes to disk; opening the JSON restores them.
 3D EXPORT
 Export 3D (.dae) creates a COLLADA 1.4.1, Z-up, metres, with site surface,
 all placed buildings, roads, plots, parks and shapes, including hidden layers/groups.
-V0.6 uses library_nodes component definitions and instance_node references for
+V0.8 uses library_nodes component definitions and instance_node references for
 each project and group, including nested groups, named IDs and matrix transforms.
 COLLADA-safe names use underscores; original names including spaces, punctuation
 and project numbers are retained in TURNER_CITY extra metadata.
@@ -72,7 +77,7 @@ OPTIONAL SKETCHUP NAMED COLLADA IMPORTER
 If native import does not retain the hierarchy, install the included
 Turner City Named COLLADA Importer.rbz through SketchUp Extension Manager.
 Open a blank SketchUp file, choose Extensions > Turner City - Import named
-COLLADA, and select the DAE exported from City Studio V0.6.
+COLLADA, and select the DAE exported from City Studio V0.8.
 This importer reads City Studio's own DAE format, recreates nested native
 SketchUp groups, restores exact names, and converts metres to SketchUp inches.
 It imports geometry as a new city group in the active editing context.
@@ -85,19 +90,25 @@ conversion and are not reconstructed. No textures or SketchUp scene metadata.
 Native SKP/DWG writing is not included.
 
 LIBRARY
-90 numbered slots, 70 preloaded models, 20 missing. Missing slots accept individual
-COLLADA files; each project can be placed only once. Existing previews retained.
-Project 59 uses the V0.3 cleaned mesh (distant disconnected cluster excluded).
+85 directory entries, 81 preloaded models, 4 missing (17, 52, 54, 66).
+Rev 2 replacements: 26, 59, 69. New: 43, 44, 47, 51, 56, 60, 74, 76, 77, 78, 86.
+Slots 78 and 86 restored; empty slots 70 and 75 provisionally removed to maintain 85 entries.
+If an older project contains an imported addition in a removed slot, open it in V0.7.
+Missing slots accept individual COLLADA files; each project can be placed only once.
+New and replacement thumbnails are generated from converted geometry.
+Project 59: 156,442 distant triangles excluded; 4,010,774 retained. Review source.
+Project 74: source model height is 0.0254 m; retained as supplied.
+
+INTERFACE
+The ribbon is split into Tools, Design tools, Views and Precision.
+The moon/sun button switches light/dark interface themes. The central canvas is unchanged.
+Roads, Shapes and Planning controls are separate; Planning controls contain only city boundary dimensions.
 
 TEST STATUS
-V0.6: Chromium compatibility-renderer tests passed for Shift/Ctrl selection
-in viewport and tree, toggling selection, grouping mixed objects, nested group
-creation, and actual DAE download with bundled building, road and shape.
-The exported XML contains named component definitions, instances, nested groups
-and original label metadata. The optional Ruby importer passed Ruby syntax
-checks and a mocked SketchUp API test of nested names, mesh calls and transforms.
-Direct offline launch was blocked by browser policy in this test environment;
-the HTML and bundled model script were injected for testing.
-Native SketchUp import (both standard and optional importer), hardware WebGL,
-and full-library performance still require desktop testing.
-Prior V0.5 project JSON format is unchanged for compatibility.
+V0.8: JavaScript syntax checked. All 81 compressed model payloads validated for
+triangle counts, buffer lengths and index bounds. Chromium compatibility renderer
+tested launch, 85/81/4 counts, right-panel order, decoding replacement 26 and 69,
+window/crossing selection, Shift/Ctrl toggles, grouping and hierarchy display.
+Direct file/localhost navigation was blocked by browser policy; HTML and two
+bundled model scripts were injected for testing. Hardware WebGL, direct offline
+launch, native SketchUp import and full-library performance remain unverified.

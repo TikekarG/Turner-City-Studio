@@ -1,4 +1,4 @@
-TURNER CITY STUDIO V0.3 - PROJECT INVENTORY
+TURNER CITY STUDIO V0.8 - 85 directory entries, 81 ready, 4 missing
 
 01 | READY | Vaughan Data Centre
 02 | READY | The University of Illinois at Chicago Grenshaw Street Parking Structure
@@ -42,24 +42,24 @@ TURNER CITY STUDIO V0.3 - PROJECT INVENTORY
 40 | READY | Del Valle Library
 41 | READY | Trinity University - Welcome Center Event Hall
 42 | READY | Confidential Research Robotics Facility
-43 | MISSING | Project 43
-44 | MISSING | Project 44
+43 | READY | 1072 West Peachtree Street  AKA Alina
+44 | READY | University of Georgia  Medical Education and Research Building
 45 | READY | Hyatt Regency Ha Long Bay
 46 | READY | Gerald R. Ford International Airport Consolidated Rental Car Facility ConRAC
-47 | MISSING | Project 47
+47 | READY | New College of Pharmacy Building
 48 | READY | University Health Systems Palo Alto Community Hospital
 49 | READY | Washington Branch Library
 50 | READY | Operations Center
-51 | MISSING | Project 51
+51 | READY | Tennessee Multi-Agency Law Enforcement Training Academy
 52 | MISSING | Project 52
 53 | READY | Pace University - 1 Pace Plaza East Renovation
 54 | MISSING | Project 54
 55 | READY | Clemson University College of Veterinary Medicine
-56 | MISSING | Project 56
+56 | READY | Wellstar Columbia County Hospital   MOB
 57 | READY | Orlando Health Wiregrass Ranch Hospital
 58 | READY | SMH Phase III Brian D. Jellison Cancer Institute
 59 | READY | Hillside Bodrum Hotel
-60 | MISSING | Project 60
+60 | READY | Villanova University Falvey Library at Vic Maggitti Hall
 61 | READY | Horizon Tower at Adventist HealthCare Shady Grove Medical Center
 62 | READY | Nissan Stadium
 63 | READY | NJPAC Arts Education District
@@ -68,25 +68,20 @@ TURNER CITY STUDIO V0.3 - PROJECT INVENTORY
 66 | MISSING | Project 66
 67 | READY | New Kennel and Veterinary Care Facility
 68 | READY | New Annex Project
-69 | READY | Denver Broncos Team Headquarters Training Facility
-70 | MISSING | Project 70
+69 | READY | Denver Broncos Team Headquarters   Training Facility
 71 | READY | 118 Textile Museum
 72 | READY | Confidential Data Center
 73 | READY | Highmark Stadium
-74 | MISSING | Project 74
-75 | MISSING | Project 75
-76 | MISSING | Project 76
-77 | MISSING | Project 77
-78 | MISSING | Project 78
-79 | MISSING | Project 79
+74 | READY | Whitesboro CSD  Capital Improvement Project
+76 | READY | Station Twelve
+77 | READY | The Buffalo and Erie County Botanical Gardens
+78 | READY | Greater Johnstown CSD  Capital Improvement Project
 80 | READY | Berea College Edwards Building
 81 | READY | Cincinnati Hamilton County Public Library Symmes Township Branch
 82 | READY | Project Hi-Light
 83 | READY | University of Kentucky Agriculture Research Facility
 84 | READY | NAB
 85 | READY | EXPO 2050 - Phase 1
-86 | MISSING | Project 86
+86 | READY | CLB 2  3  4    5
 87 | READY | Vantage OH 11 12 13
 88 | READY | NLH
-89 | MISSING | Project 89
-90 | MISSING | Project 90
