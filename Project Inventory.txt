@@ -1,0 +1,92 @@
+TURNER CITY STUDIO V0.3 - PROJECT INVENTORY
+
+01 | READY | Vaughan Data Centre
+02 | READY | The University of Illinois at Chicago Grenshaw Street Parking Structure
+03 | READY | UChicago Medicine Cancer Center
+04 | READY | The Barack Obama Foundation Obama Presidential Center
+05 | READY | Northwestern University Ryan Field Redevelopment
+06 | READY | Safra National Bank Headquarters
+07 | READY | Royal Caribbean Group Headquarters
+08 | READY | Universal Health Services Alan B. Miller Medical Center
+09 | READY | Yale University - Upper Science Hill Development - Wright Lab Addition Confidential
+10 | READY | Yale New Haven Hospital - Adams Neurosciences Center
+11 | READY | Greenwich Central Middle School
+12 | READY | Charles R. Drew University Health Professions Education Building
+13 | READY | Emanate Health Queen of the Valley ED ICU Expansion
+14 | READY | University of California Merced Medical Education Building
+15 | READY | Resources Building Renovation
+16 | READY | Case Western Reserve University Interdisciplinary Science and Engineering Building
+17 | MISSING | Project 17
+18 | READY | Barbara and Gerson Bakar Gateway
+19 | READY | Johns Hopkins Henrietta Lacks Building
+20 | READY | Polk County Iowa Data Center Building 7
+21 | READY | Dallas County Training Center
+22 | READY | Confidential Data Centers DSM42-43
+23 | READY | Panasonic EV Battery Manufacturing Facility
+24 | READY | Offices at Overlook
+25 | READY | META Data Center Buildings 5 6
+26 | READY | Olathe Police Training Facility
+27 | READY | Geiger Ready-Mix Batch Plant
+28 | READY | Texas A M University Law Education Building
+29 | READY | North Dallas Bank Trust
+30 | READY | Aligned Data Center DFW04-1
+31 | READY | MXD Commercial Tower
+32 | READY | Fan Pier H
+33 | READY | Saint Vincent College Dunlap Family Athletic and Recreation Center
+34 | READY | FIFA WC 2026 Venue Specific Training Sites VSTS - Vancouver
+35 | READY | Surrey Memorial Hospital Renal Services Centre
+36 | READY | Whitecourt Cultural and Events Centre
+37 | READY | Vernon Active Living Centre
+38 | READY | Philadelphia Ballet
+39 | READY | East Classroom Building
+40 | READY | Del Valle Library
+41 | READY | Trinity University - Welcome Center Event Hall
+42 | READY | Confidential Research Robotics Facility
+43 | MISSING | Project 43
+44 | MISSING | Project 44
+45 | READY | Hyatt Regency Ha Long Bay
+46 | READY | Gerald R. Ford International Airport Consolidated Rental Car Facility ConRAC
+47 | MISSING | Project 47
+48 | READY | University Health Systems Palo Alto Community Hospital
+49 | READY | Washington Branch Library
+50 | READY | Operations Center
+51 | MISSING | Project 51
+52 | MISSING | Project 52
+53 | READY | Pace University - 1 Pace Plaza East Renovation
+54 | MISSING | Project 54
+55 | READY | Clemson University College of Veterinary Medicine
+56 | MISSING | Project 56
+57 | READY | Orlando Health Wiregrass Ranch Hospital
+58 | READY | SMH Phase III Brian D. Jellison Cancer Institute
+59 | READY | Hillside Bodrum Hotel
+60 | MISSING | Project 60
+61 | READY | Horizon Tower at Adventist HealthCare Shady Grove Medical Center
+62 | READY | Nissan Stadium
+63 | READY | NJPAC Arts Education District
+64 | READY | Hobson College
+65 | READY | Pratt Institute Student Wellness Center
+66 | MISSING | Project 66
+67 | READY | New Kennel and Veterinary Care Facility
+68 | READY | New Annex Project
+69 | READY | Denver Broncos Team Headquarters Training Facility
+70 | MISSING | Project 70
+71 | READY | 118 Textile Museum
+72 | READY | Confidential Data Center
+73 | READY | Highmark Stadium
+74 | MISSING | Project 74
+75 | MISSING | Project 75
+76 | MISSING | Project 76
+77 | MISSING | Project 77
+78 | MISSING | Project 78
+79 | MISSING | Project 79
+80 | READY | Berea College Edwards Building
+81 | READY | Cincinnati Hamilton County Public Library Symmes Township Branch
+82 | READY | Project Hi-Light
+83 | READY | University of Kentucky Agriculture Research Facility
+84 | READY | NAB
+85 | READY | EXPO 2050 - Phase 1
+86 | MISSING | Project 86
+87 | READY | Vantage OH 11 12 13
+88 | READY | NLH
+89 | MISSING | Project 89
+90 | MISSING | Project 90

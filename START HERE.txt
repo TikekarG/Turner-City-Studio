@@ -1,0 +1,103 @@
+TURNER CITY STUDIO V0.6
+=======================
+Extract the entire ZIP. Open Turner City Studio.html in current Chrome or Edge.
+Keep the models folder beside the HTML. No hosting or SketchUp is needed for planning.
+
+START / SAVE / OPEN
+On launch choose Create new project or Open JSON project. Older .city files are also accepted.
+Save project (Ctrl+S) downloads a named .json containing placed objects, transforms,
+roads, shapes, named nested groups, group visibility, scene views, current camera,
+layers, grid/snap, site and imported additions.
+The 70 bundled models are referenced by project ID, not embedded in each JSON.
+Share the JSON with teammates who have this same application package.
+New project keeps the currently loaded library additions but clears the layout, groups and scenes.
+Save library separately if you want to reuse additions in other sessions.
+
+ROADS
+Select Road, choose type and width, then click control points.
+Spline roads finish with Enter or Finish spline. To edit a road already placed,
+choose Select / move and select the road (or select it in Scene objects).
+Change Road width (m) or Width preset in Properties. The centreline stays fixed.
+
+SHAPES
+Choose Shapes in the toolbar, then type and colour in the right panel.
+Rectangle: two opposite corners. Circle: centre and radius point.
+Line / polyline or spline: click points, Enter / Finish open to leave open;
+Close loop or click near first point (at least three points) for a filled area.
+Closed splines are smooth organic outlines. Avoid crossing the outline.
+Select a shape to recolour it or enter Move / Add / Remove vertex mode.
+Add vertex: click near a control edge. Remove vertex: click a handle.
+Move vertex: drag a handle. Done returns to the transform gizmo.
+Editing circle/rectangle vertices converts them to a free polygon.
+The palette is white, grey, green and blue.
+
+GIZMO
+Select a building, road, plot, park or shape.
+Drag red X or green Y arrows to move along world axes; drag the centre square
+to move freely in the site plane. Drag the amber ring to rotate about vertical Z.
+Elevation remains editable in building Properties. Top view is useful for precision.
+
+GROUPS AND SCENE OBJECTS
+Shift+click or Ctrl+click objects in the viewport or the scene tree to toggle multiple selections.
+Plain click replaces the selection; modifier-click on an empty area keeps it.
+Middle-button drag or the Pan tool pans the workspace; Shift is no longer a pan shortcut.
+Click Group or Ctrl+G, then enter a name. Groups can contain buildings, roads,
+shapes, plots, green spaces and other groups. Click a group in the tree to
+select all its descendants; click a member row to edit it individually.
+Move/rotate a group with its gizmo or Properties; relative positions are retained.
+Rename, Hide/Show, and Ungroup are available in the group controls.
+Ctrl+Shift+G ungroups one selected group without changing object positions.
+Group visibility is saved in JSON; saved views continue to store camera/layers/grid.
+Group deletion deletes its members after confirmation. Undo/Redo supports groups.
+Hover over controls for contextual tooltips. Group transforms are stored as
+individual world-space object transforms, so ungrouping does not move objects.
+
+SAVED VIEWS
+Enter a scene name and click + New view. Click a scene row to recall it.
+Change camera/layers/grid, then click Update selected (or Alt+U) to overwrite
+that scene. To rename, select scene, edit name and click Rename on its row.
+Save project to persist scenes to disk; opening the JSON restores them.
+
+3D EXPORT
+Export 3D (.dae) creates a COLLADA 1.4.1, Z-up, metres, with site surface,
+all placed buildings, roads, plots, parks and shapes, including hidden layers/groups.
+V0.6 uses library_nodes component definitions and instance_node references for
+each project and group, including nested groups, named IDs and matrix transforms.
+COLLADA-safe names use underscores; original names including spaces, punctuation
+and project numbers are retained in TURNER_CITY extra metadata.
+Try SketchUp File > Import > COLLADA (.dae) first. Native SketchUp import may
+still normalize names or flatten groups depending on its importer.
+
+OPTIONAL SKETCHUP NAMED COLLADA IMPORTER
+If native import does not retain the hierarchy, install the included
+Turner City Named COLLADA Importer.rbz through SketchUp Extension Manager.
+Open a blank SketchUp file, choose Extensions > Turner City - Import named
+COLLADA, and select the DAE exported from City Studio V0.6.
+This importer reads City Studio's own DAE format, recreates nested native
+SketchUp groups, restores exact names, and converts metres to SketchUp inches.
+It imports geometry as a new city group in the active editing context.
+It uses SketchUp Ruby and the REXML library; availability and performance must
+be tested in your SketchUp installation. Save As SKP after importing.
+Sample Named Export.dae is included for a quick test with a building, road,
+shape and nested groups. It is not a completed city plan.
+Internal original SketchUp component hierarchies were flattened during V0.3
+conversion and are not reconstructed. No textures or SketchUp scene metadata.
+Native SKP/DWG writing is not included.
+
+LIBRARY
+90 numbered slots, 70 preloaded models, 20 missing. Missing slots accept individual
+COLLADA files; each project can be placed only once. Existing previews retained.
+Project 59 uses the V0.3 cleaned mesh (distant disconnected cluster excluded).
+
+TEST STATUS
+V0.6: Chromium compatibility-renderer tests passed for Shift/Ctrl selection
+in viewport and tree, toggling selection, grouping mixed objects, nested group
+creation, and actual DAE download with bundled building, road and shape.
+The exported XML contains named component definitions, instances, nested groups
+and original label metadata. The optional Ruby importer passed Ruby syntax
+checks and a mocked SketchUp API test of nested names, mesh calls and transforms.
+Direct offline launch was blocked by browser policy in this test environment;
+the HTML and bundled model script were injected for testing.
+Native SketchUp import (both standard and optional importer), hardware WebGL,
+and full-library performance still require desktop testing.
+Prior V0.5 project JSON format is unchanged for compatibility.
